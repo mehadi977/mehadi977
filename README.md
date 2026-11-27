@@ -25,6 +25,14 @@
 
 ---
 
+## 💻 Top Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehadi977&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+---
+
 ## 🧭 Roadmap
 
 | Stage | Focus |
@@ -61,18 +69,6 @@
 <p align="center">
   <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" />
   <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" />
-</p>
-
----
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mehadi977&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 💻 Top Languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehadi977&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 ---
