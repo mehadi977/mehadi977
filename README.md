@@ -38,8 +38,8 @@
 | Stage | Focus |
 |:---:|---|
 | ✅ **Done** | C++ · Problem Solving · DSA |
-| 🔄 **Now** | Python OOP · Database Management |
-| 🚀 **Next** | Software Development Projects |
+| ✅ **Done** | Python OOP · Database Management |
+| 🔄 **Next** | Software Development Projects |
 
 ---
 
