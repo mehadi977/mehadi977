@@ -39,7 +39,7 @@
 |:---:|---|
 | ✅ **Done** | C++ · Problem Solving · DSA |
 | ✅ **Done** | Python OOP · Database Management |
-| 🔄 **Next** | Software Development Projects |
+| 🔄 **Now** | Software Development Projects |
 
 ---
 
